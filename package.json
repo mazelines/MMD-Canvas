@@ -43,7 +43,7 @@
     "url": "https://github.com/mazelines/MMD-Canvas.git"
   },
   "dependencies": {
-    "three": "^0.187.0"
+    "three": "^0.188.0"
   },
   "devDependencies": {
     "@electron/asar": "^3.4.1",
